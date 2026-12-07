@@ -1,6 +1,6 @@
 ---
 layout: post
-date: 2026-12-15 00:00
+date: 2026-12-07 00:00
 title: "Teaching Research Software Engineering with JOSS"
 category:
 - announcements
